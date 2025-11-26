@@ -1,0 +1,117 @@
+[
+	{
+		"model": "tenant_app.testcasegroup",
+		"fields": {
+			"name": "Automation_RFC_related_Testcases",
+			"description": "This group is a list of checks that explicitly name \"RFC\" in the title."
+		}
+	},
+	{
+		"model": "tenant_app.testcasetotestcasegroup",
+		"fields": {
+			"testcase": 64,
+			"testcase_group": [
+				"RFC related Testcases"
+			]
+		}
+	},
+	{
+		"model": "tenant_app.testcasetotestcasegroup",
+		"fields": {
+			"testcase": 65,
+			"testcase_group": [
+				"RFC related Testcases"
+			]
+		}
+	},
+	{
+		"model": "tenant_app.testcasetotestcasegroup",
+		"fields": {
+			"testcase": 66,
+			"testcase_group": [
+				"RFC related Testcases"
+			]
+		}
+	},
+	{
+		"model": "tenant_app.testcasetotestcasegroup",
+		"fields": {
+			"testcase": 112,
+			"testcase_group": [
+				"RFC related Testcases"
+			]
+		}
+	},
+	{
+		"model": "tenant_app.testcasetotestcasegroup",
+		"fields": {
+			"testcase": 114,
+			"testcase_group": [
+				"RFC related Testcases"
+			]
+		}
+	},
+	{
+		"model": "tenant_app.testcasetotestcasegroup",
+		"fields": {
+			"testcase": 118,
+			"testcase_group": [
+				"RFC related Testcases"
+			]
+		}
+	},
+	{
+		"model": "tenant_app.testcasetotestcasegroup",
+		"fields": {
+			"testcase": 126,
+			"testcase_group": [
+				"RFC related Testcases"
+			]
+		}
+	},
+	{
+		"model": "tenant_app.testcasetotestcasegroup",
+		"fields": {
+			"testcase": 156,
+			"testcase_group": [
+				"RFC related Testcases"
+			]
+		}
+	},
+	{
+		"model": "tenant_app.testcasetotestcasegroup",
+		"fields": {
+			"testcase": 191,
+			"testcase_group": [
+				"RFC related Testcases"
+			]
+		}
+	},
+	{
+		"model": "tenant_app.testcasetotestcasegroup",
+		"fields": {
+			"testcase": 193,
+			"testcase_group": [
+				"RFC related Testcases"
+			]
+		}
+	},
+	{
+		"model": "tenant_app.testcasetotestcasegroup",
+		"fields": {
+			"testcase": 213,
+			"testcase_group": [
+				"RFC related Testcases"
+			]
+		}
+	},
+	{
+		"model": "tenant_app.testcasetotestcasegroup",
+		"fields": {
+			"testcase": 233,
+			"testcase_group": [
+				"RFC related Testcases"
+			]
+		}
+	}
+]

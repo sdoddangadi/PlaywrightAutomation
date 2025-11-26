@@ -1,0 +1,48 @@
+{
+	"key": "MSEqvtDt1Wz1Kkcg+gbWyVPMvuv7XKFoY+L8fYbPuZ+0Dq/NlXyYhJEC9YoOO/m42HwGUbIblJP3R+979mMUECOHhEwLxEH97K+zicK+wtcEGfejerGcts2PM67jw3Phy5tPfJmx8yQkEZYXtEP49prWmA/8u4gsu1wI2EtOcz8h7tn6amjBgDsO2TkV60cmt2CvBQVfPzpG9UfcGcaTaotJj1HqoaxzA1gnLOdH9PgoAHzP28cEGhczU9g+rM9zX2hcbZ/ACiIOchtDTXuwsbyBURHUbf2irxLFTznndUhPvBZ2WjlXrQ9myM4+4F9iQVxfgyPSih4l8mV2GKVnOtX8pHR+UhKW5c1pF7CDG2PNSxBllhyLmb7lz0a8UyBrbqR8F/BSLfSzxwZ4aII3CjxlxXrX7SvT1FqG9LmmtQa1aUv04ZQuprC2ae7EYlZifo61Ujy/glwvdyFcAsQyxDF5PwekhsMi4UKnuzpC/v6FBxNEdbbl6bo4YnUEf3i3UURQqBhYqInjjCluiMXe3tFAVFYSVshGt4fosdnl5KRX/3lpwtXK/vqHnxwwCn3vMaU8N99UziWVbHPWJq95TXMqWaIpm40VUiwSs/nB1fY8r7RHEPufdFOGD6VXoKv7flzMgy0dGJaw2HPzK8DEUkmvJo9AZohMtzINZW5qrXn+X0cNYTbx43pZh/Diqx5jeMHFXp3q8GSwQL+5mgsXZjA3eR6GbvCuJOCt6iI42n/YLvYlyiBYUKScjcaXeYnyGqAGuhc7Tihh2O2x8dGin0XcP0SH5eaGZq72YtRVs6DQoIpZCgQU8izfv7zzk3w5nHDTS14CnUCTh2CbX5XKEDK8eUt0LtVW2tV7RhWu/Er1Xxaud0+dvVKnpTIUPJn4ppEfjWHxcV8CqhzdKgF5Xeaj/W76xB/yo+v2xqLd81k+qkcyyxP+Vbe3qlI9lVd/p2kjGE0A7oTPDrBypJt3gLuFAC/rmd0DOB7I58DjaIj7jmhMXkCfL2KSE6aMMi0S2xGsfx1Co9ccEnhStuPQb7ikUksGfXvCSGQxzbkNnZPbwlXzX7stRYTY4cjfCD0SmkET6HHUjPmBGUXrhu0zB1a8sVwlPaBQc9zV/2C3egO7fY8n1Uzt3ovHCpwl1YnZ84yIPL5raydoadJnYio/U7ruRVdVwoZ/lPGnv1P6SxNgnxkIcf4np2bHrlS1HZ1xL66DCvs2iWnSY1tiOuqLRmPfqqibZa11dQX1DqlTEH/VDSZSsIHDpkpa5M24Y7Xlq7KKbDUAn0PWqmMkhtN7Q2ioM98KRDQ34TKKs/V7hPEUwLlhQU8LncmYPPnH3JTCbGdeGHcazmgntWDbms945A==",
+	"sids": [
+		{
+			"sid": "SMS",
+			"unique_sid": "000000000800795360",
+			"hardware_key": "G1654465741",
+			"installation_number": "0090057438"
+		},
+		{
+			"sid": "TS8",
+			"unique_sid": "000000000850710028",
+			"hardware_key": "T2008675610",
+			"installation_number": "0020250907"
+		},
+		{
+			"sid": "KCC",
+			"unique_sid": "000000000311574091",
+			"hardware_key": "Z0666970472",
+			"installation_number": "0020067582"
+		},
+		{
+			"sid": "S4D",
+			"unique_sid": "000000000800585885",
+			"hardware_key": "V1340625346",
+			"installation_number": "0021208920"
+		},
+		{
+			"sid": "ECC",
+			"unique_sid": "000000000310604932",
+			"hardware_key": "X1355160050",
+			"installation_number": "0020067582"
+		}
+	],
+	"customer": "smarterSec GmbH",
+	"categories": [
+		"1",
+		"4",
+		"17",
+		"31",
+		"76"
+	],
+	"tenant_uid": "Internal",
+	"valid_from": "2023-02-20",
+	"valid_until": "2030-12-31",
+	"contact_person": "Leonard Ertel",
+	"contact_person_email": "leonard.ertel@smartersec.com"
+}

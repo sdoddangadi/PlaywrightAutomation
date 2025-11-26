@@ -1,0 +1,25 @@
+{
+	"key": "ge15xYpsK/Zz/MZmdBiogJnOCH0iDqpjeNbAifm1HcNHmGOPQeNmX7pgpoixvSdRwYNaz/sB9kKpAwIsaQyp9fNpg6Wc1+I1nzZ6bUSIm4+4AKjVlhw2AyE9fSNXmSFH+eEj9/h3UdoPj0n0R/a2coP6GcxmxGW+51kmzsmZ26FAxKtN4u8apUcojFvckas1ElR4fDbQNcPgdJFeaMYBZv9Dzz8n6zn7pSqUJcdf5330w7oF31wCtX1C7Y/6MvFkHqZB4umPfrJcIuvdFSKRDkcb5wyCJWrBjTF605hroIKzpicYNBIQDLoAroUlvfcK85BP4U+0FN4NYTikiLyMQ5vdCHPusjkjP2n1hBgfxuwEaB/E4CLQrSdxRqyKVw3ScX/Oynqki/sLpdPV1lGwWrrYEA/oTO4ZL3iXTgnqCH0H6YtvzJRx7MjSOIgdsrjEgZ1yn7C7R0QobD2XETVdqRCCDTUhHHNImxaFPBKXBdDbqoz4gFysE8Im5H6JyzoOw8uTlww56Ngl+JfYPH3+hKLqh7kEVjZT5OS3vgJK2SzTHXRto+Js3h7yCHMkHMk3iGIQS63HNblebY5JmYBn9kVSpNGu5RFKyIJeJ4UgEg/Ym1jFk3XQlfbx+Yq0rUyk5EexzIhDwVvUJnkNBbgfA7D2V0RDHDulrjk8rF5JHK+7AGS/72GhNhOsURPhwCaI3Nv8Xwsb9Zud/JwkapZa2woMI9nVOAJYbvnrulf2+Qy2P4ZTjskRFZ0+Pw7Bu7PN8+x/tS7Zliw9aihpN0xdKEyTJCxqot6rndU7kX0oG1barLPNRM72SEYNg29haOYCcfjjQCzA9xcIGIs5GTuETSQO+sb2CJs11euK32euUYJg/5msfsqt+plqqNPwRXClwAXYEcN/fVfS/DcoUzOHTO9+RGF9pEMnB4EN3x+I2CZhDdr1F1dJfV+DOVLG99m5vGm/u7ZI66sqyPRPSl37W+z7kfRTk+p1Cp/mW4yh5oAvZxBszApixnZ/JU65LjofZWesY4ZbCAe/sAnAQvhfsAxRwkxxBenw770o7GIrJiHGds/c1MsMA97JvuczWjGf+mI/PUUqO/nh6OydKXPVGKMWQ4Eq25ptsdikSBysd8YcATv6agRgMvfKnk+7vtj0jbdguwxG1Za7PKqfTOWruFDd4IJP/H24zTnTEbDiDR8cUeoGMus9BekNdVGtWDpfXp5kE9oHntOzazmTuMd5pM8p8wg/rnq3IP2NhJOAa9IQF2sNdJqDCmWLHvjgPhzrkWDATv2Evxn+yq5uEcpywde78xL8KthyQcJjVld5hcg3gFHSM/Vwl07MDgb6hHF/HRFaaucwk4SRPIeoIscyLA==",
+	"sids": [
+		{
+			"sid": "ECC",
+			"categories": [
+				"1",
+				"4",
+				"17",
+				"31",
+				"76"
+			],
+			"unique_sid": "000000000310604932",
+			"hardware_key": "X1355160050",
+			"target_technology": "SAP NetWeaver",
+			"installation_number": "0020067582"
+		}
+	],
+	"customer": "smarterSec GmbH",
+	"tenant_uid": "Internal",
+	"valid_from": "2026-01-04",
+	"valid_until": "2026-02-04",
+	"contact_person": "Janik Kastner",
+	"contact_person_email": "janik.kastner@smartersec.com"
+}

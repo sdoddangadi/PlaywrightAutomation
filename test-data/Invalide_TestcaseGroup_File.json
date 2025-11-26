@@ -1,0 +1,154 @@
+[
+	{
+		"model": "tenant_app.testcase",
+		"pk": 496,
+		"fields": {
+			"unique_grouping": true,
+			"is_log_based": false,
+			"max_runtime": "2 minutes",
+			"target_type": [
+				"SAP Web Dispatcher"
+			],
+			"impact": "HIGH",
+			"pptx_showcase": false,
+			"demo_availability": false,
+			"scan_condition": "SELECT STDOUT AS PATH\nFROM {COMMAND} \nWHERE PATH !=''",
+			"recommended_schedule": 7,
+			"average_mitigation": 7,
+			"mitigation_priority": 50
+		}
+	},
+	{
+		"model": "tenant_app.testcasetocategory",
+		"fields": {
+			"testcase": 496,
+			"category": 1
+		}
+	},
+	{
+		"model": "tenant_app.testcasetext",
+		"fields": {
+			"testcase": 496,
+			"language": [
+				"EN"
+			],
+			"keyword": "short_description",
+			"text": "SAP Provisioning Manager - Secure Cleanup of the .sapinst Directory"
+		}
+	},
+	{
+		"model": "tenant_app.testcasetext",
+		"fields": {
+			"testcase": 496,
+			"language": [
+				"EN"
+			],
+			"keyword": "description",
+			"text": "SAP Software Provisioning Manager (SWPM) is a tool used to install, copy, rename, or uninstall SAP systems. During its execution, it creates a hidden directory named .sapinst in the home directory of the user running the tool. This directory temporarily stores runtime data and initial log files that may include sensitive information such as IP addresses and user identifiers, including S-User IDs."
+		}
+	},
+	{
+		"model": "tenant_app.testcasetext",
+		"fields": {
+			"testcase": 496,
+			"language": [
+				"EN"
+			],
+			"keyword": "how_to",
+			"text": "To reproduce and locate the .sapinst directory created by the Software Provisioning Manager, you can use a simple command that searches the entire file system for directories named .sapinst. This helps confirm whether the directory still exists and where it is located. Run the following command in a terminal:\n\nfind / -type d -name \".sapinst\" 2>/dev/null\n\nThis command searches from the root directory (/) for any directory named .sapinst."
+		}
+	},
+	{
+		"model": "tenant_app.testcasetext",
+		"fields": {
+			"testcase": 496,
+			"language": [
+				"EN"
+			],
+			"keyword": "mitigation",
+			"text": "To mitigate the risks associated with the .sapinst directory after locating it , Use the following command \n\nfind / -type d -name \".sapinst\" -exec rm -rf {} \\; 2>/dev/null\n\n"
+		}
+	},
+	{
+		"model": "tenant_app.testcasetext",
+		"fields": {
+			"testcase": 496,
+			"language": [
+				"EN"
+			],
+			"keyword": "risk",
+			"text": "Directory .sapinst may contain sensitive information such as IP addresses and user identifiers, including S-User IDs. Retaining these log files unnecessarily increases the risk of unauthorized access to personal or system-related data. In environments with strict data protection policies, such as GDPR-compliant systems, keeping such data beyond its intended use period can lead to compliance violations. Therefore, to ensure security, data protection, and privacy, it is strongly recommended to delete the `.sapinst` directory once it is no longer needed.\n"
+		}
+	},
+	{
+		"model": "tenant_app.testcasesecurityreference",
+		"fields": {
+			"testcase": 496,
+			"title": "Running Software Provisioning Manager | Procedure | Step 12",
+			"url": "https://help.sap.com/docs/SLTOOLSET/99e5f3d36be84dfab6ac68ac47920cab/3bef20d729b84e31bbced506c5b287c0.html?version=CURRENT_VERSION_SWPM20&locale=en-US#procedure"
+		}
+	},
+	{
+		"model": "tenant_app.businessimpactrating",
+		"fields": {
+			"testcase": 496,
+			"short_description": "The product writes sensitive information to a log file.",
+			"cwe_category": "CWE-532: Insertion of Sensitive Information into Log File",
+			"has_cvss": false,
+			"attack_vector": "",
+			"attack_complexity": "",
+			"privileges_required": "",
+			"user_interaction": "",
+			"scope": "",
+			"confidentiality": "",
+			"integrity": "",
+			"availability": ""
+		}
+	},
+	{
+		"model": "tenant_app.businessimpactrating",
+		"fields": {
+			"testcase": 496,
+			"short_description": "The product inappropriately exposes a directory listing with an index of all the resources located inside of the directory.",
+			"cwe_category": "CWE-548: Exposure of Information Through Directory Listing",
+			"has_cvss": false,
+			"attack_vector": "",
+			"attack_complexity": "",
+			"privileges_required": "",
+			"user_interaction": "",
+			"scope": "",
+			"confidentiality": "",
+			"integrity": "",
+			"availability": ""
+		}
+	},
+	{
+		"model": "tenant_app.extractiontotestcase",
+		"fields": {
+			"testcase": 496,
+			"extraction": 1891
+		}
+	},
+	{
+		"model": "tenant_app.extraction",
+		"pk": 1891,
+		"fields": {
+			"datasource_name": "COMMAND",
+			"selection_type": "SSH",
+			"authentication_method": "BASIC",
+			"oauth2_service": null,
+			"select_condition": ""
+		}
+	},
+	{
+		"model": "tenant_app.extractionargument",
+		"fields": {
+			"extraction": 1891,
+			"key": "command",
+			"value": "find / -type d -name \".sapinst\" 2>/dev/null",
+			"data_type": "VAR",
+			"list_name": "",
+			"list_index": 1
+		}
+	}
+]

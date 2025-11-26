@@ -1,0 +1,65 @@
+{
+  "cookies": [
+    {
+      "name": "csrftoken",
+      "value": "2yqGVDTlPH5L3JioDkLW6xTjFrlrpyKt",
+      "domain": "cas.smartersec.com",
+      "path": "/",
+      "expires": 1794572421.656,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sessionid",
+      "value": "irz0emz50b3qaz0g9slmcovj5r7mabyh",
+      "domain": "cas.smartersec.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "messages",
+      "value": "W1siX19qc29uX21lc3NhZ2UiLDAsMjUsIkxvZ2luIHN1Y2NlZWRlZC4gV2VsY29tZSwgc2RvZGRhbmdhZGkuIiwiIl1d:1vJsmm:VuxYB0eTfbbhfpD7mmbtiZjbGecWLQY-YgU11e0j4d8",
+      "domain": "global-platform.smartersec.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sessionid",
+      "value": "l9bl02217xqduptymifmjeitftjp0zfv",
+      "domain": "global-platform.smartersec.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "csrftoken",
+      "value": "3jjTxeDiHcvkJNDBxQiETS6OInGDjhpi",
+      "domain": "global-platform.smartersec.com",
+      "path": "/",
+      "expires": 1794572421.907,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "django_timezone",
+      "value": "Europe/Berlin",
+      "domain": "global-platform.smartersec.com",
+      "path": "/global_app/global-accounts",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    }
+  ],
+  "origins": []
+}
